@@ -20,7 +20,7 @@
 ```plaintext
 카메라 (웹캠/휴대폰) → 관절 추출 (MediaPipe) → 상태 분석 (딥러닝 모델) → 낙상 판단 → 알림 (Telegram) 발송
 ```
- ![image](https://github.com/user-attachments/assets/ce181fd3-d190-4773-b1cb-594ee67eae93) 
+<img src="https://github.com/user-attachments/assets/ce181fd3-d190-4773-b1cb-594ee67eae93"> 
 
 ---
 
